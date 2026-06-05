@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Course Enrollment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Student Course Enrollment System</h1>
+</header>
+
+<div class="container">
+
+    <!-- Registration Form -->
+    <div class="card">
+        <h2>Student Registration</h2>
+
+        <input type="text" id="name" placeholder="Student Name">
+        <input type="text" id="studentId" placeholder="Student ID">
+        <input type="email" id="email" placeholder="Email">
+        <input type="password" id="password" placeholder="Password">
+
+        <button onclick="registerStudent()">Register</button>
+    </div>
+
+    <!-- Login Form -->
+    <div class="card">
+        <h2>Student Login</h2>
+
+        <input type="text" id="loginId" placeholder="Student ID">
+        <input type="password" id="loginPassword" placeholder="Password">
+
+        <button onclick="loginStudent()">Login</button>
+
+        <p id="loginMessage"></p>
+    </div>
+
+    <!-- Course Enrollment -->
+    <div class="card hidden" id="courseSection">
+        <h2>Course Enrollment</h2>
+
+        <select id="course">
+            <option value="Python Programming">Python Programming</option>
+            <option value="Java Programming">Java Programming</option>
+            <option value="Web Development">Web Development</option>
+            <option value="Data Science">Data Science</option>
+        </select>
+
+        <button onclick="enrollCourse()">Enroll Course</button>
+
+        <h3>My Courses</h3>
+        <ul id="courseList"></ul>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
